@@ -9,17 +9,17 @@
     "preview": "serve dist"
   },
   "devDependencies": {
-    "@types/node": "^24.6.0",
-    "autoprefixer": "^10.4.21",
-    "postcss": "^8.5.6",
-    "serve": "^14.2.5",
-    "tailwindcss": "^4.1.14",
+    "@types/node": "^24.19.4",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "serve": "^14.2.8",
+    "tailwindcss": "^4.3.5",
     "typescript": "~5.9.3",
-    "vite": "^7.1.7"
+    "vite": "^7.3.8"
   },
   "dependencies": {
-    "@builder.io/qwik": "^1.16.1",
+    "@builder.io/qwik": "^1.20.4",
     "@qwikest/icons": "^0.0.13",
-    "@tailwindcss/vite": "^4.1.14"
+    "@tailwindcss/vite": "^4.3.5"
   }
 }
